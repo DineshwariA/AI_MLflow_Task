@@ -6,3 +6,6 @@ mlruns/
 .DS_Store
 .idea/
 .vscode/
+
+mlflow.db
+mlartifacts/
